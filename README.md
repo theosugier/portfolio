@@ -12,13 +12,18 @@ Version en ligne : https://theosugier.github.io/portfolio/
 
 Cloner le dépôt, puis ouvrir index.html dans un navigateur.
 
+```
 git clone https://github.com/theosugier/portfolio.git
+cd portfolio
+```
 
 ## Lancer le serveur Go
 
 Il faut Go 1.27.1 ou plus. Dans le dossier du projet :
 
+```
 go run .
+```
 
 Puis ouvrir http://localhost:8080 dans le navigateur. Ctrl + C pour arrêter le serveur.
 
