@@ -16,7 +16,7 @@ git clone https://github.com/theosugier/portfolio.git
 
 ## Lancer le serveur Go
 
-Il faut Go 1.22 ou plus. Dans le dossier du projet :
+Il faut Go 1.27.1 ou plus. Dans le dossier du projet :
 
 go run .
 
