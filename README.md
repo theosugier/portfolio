@@ -27,6 +27,13 @@ go run .
 
 Puis ouvrir http://localhost:8080 dans le navigateur. Ctrl + C pour arrêter le serveur.
 
+## Routes du serveur Go
+
+- `/` : l'accueil
+- `/projects` : la liste des projets
+- `/projects/{id}` : le détail d'un projet, par exemple `/projects/1`
+- `/static/` : les fichiers du dossier assets
+
 ## Utiliser
 
 Le menu en haut de chaque page mène à l'accueil et aux projets. Sur la page Projets, le bouton "Consulter le projet" ouvre la page détaillée de chaque projet. Pour ajouter un projet, il suffit de l'ajouter dans data/projects.json puis de relancer le serveur.
